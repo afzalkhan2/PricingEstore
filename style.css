@@ -1,0 +1,194 @@
+*{
+
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+
+    background-color: rgb(243, 241, 239);
+}
+
+nav ul{
+
+
+    list-style-type: none;
+    text-align: center;
+    background-color:rgb(253, 219, 107);
+    padding:25px;
+}
+
+nav li{
+
+    width:24%;
+    color:black;
+    display:inline-block;
+    font-size:18px;
+}
+
+nav li:hover{
+
+
+    font-size: 20px;
+    cursor:pointer;
+}
+
+
+section .product-container{
+
+
+    text-align: center;
+    margin:50px;
+}
+
+.product-card{
+
+    width:220px;
+    background-color:white;
+    padding:15px;
+    margin:10px;
+    display:inline-block;
+    position:relative;
+}
+
+section .product-card img{
+
+    width:100%;
+    height:300px;
+}
+
+.product-card:hover {
+
+    background-color:rgb(221, 217, 217);
+    box-shadow: 10px 20px 6px white;
+    color:white;
+
+
+}
+
+.price-tag{
+
+    position:absolute;
+    top:10px;
+    right:10px;
+    background-color: red;
+    color:white;
+    padding:8px 5px;
+    font-weight:bold;
+    border-radius:20px;
+
+}
+.btn{
+
+    padding:8px 50px;
+    background-color:rgb(253, 219, 107);
+    border-radius: 10px;
+    margin:10px;
+    font-size:20px;
+    border:none;
+    outline:none;
+}
+.btn:hover{
+
+    
+    color:white;
+    
+}
+
+footer{
+
+    background-color:black;
+    padding-top:50px;
+}
+
+footer .container{
+
+
+    width:1140px;
+    margin:auto;
+    display:flex;
+    justify-content: center;
+    color:white;
+    gap:50px;
+}
+footer h3{
+
+    font-size: 28px;
+    margin-bottom:15px;
+    
+}
+
+.footer-content p{
+
+    width:400px;
+    margin:auto;
+    padding:7px;
+
+}
+.footer-content ul{
+   
+    text-align:center;
+}
+footer .list{
+
+    
+    padding:0px;
+}
+.list li{
+
+
+    width:auto;
+    text-align:center;
+    list-style-type: none;
+    padding:7px;
+    position:relative;
+    
+}
+
+footer .Social-icons{
+
+
+    text-align: center;
+    padding:0px;
+} 
+
+footer .Social-icons li{
+
+    display: inline-block;
+    text-align: center;
+    padding:5px;
+
+}
+.Social-icons a i:hover{
+
+        color:rgb(253, 219, 107);
+
+}
+
+.Social-icons i{
+
+    color:white;
+    font-size:25px;
+}
+
+footer a{
+
+    text-decoration:none;
+    color:white;
+}
+
+footer a:hover{
+
+    color:rgb(253, 219, 107);
+}
+
+footer .button-bar{
+
+
+    background-color: rgb(253, 219, 107);
+    color:black;
+    font-size:16px;
+    padding:7px;
+    text-align: center;
+}
